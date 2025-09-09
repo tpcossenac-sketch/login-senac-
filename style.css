@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: url("fundo.jpg") no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.login-box {
+    background: rgba(36, 21, 1, 0.85); 
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 0 25px rgba(110, 74, 6, 0.4); 
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #553f03; 
+    text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.6);
+}
+
+.login-box input {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #332803; 
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.login-box input::placeholder {
+    color: #cce;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg, #6e4c0d, #72450b);
+    color: #001020;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: linear-gradient(90deg, #331c01, #4e2f05);
+    transform: scale(1.05);
+}
+
+.error {
+    color: #ff4c4c;
+    margin-top: 10px;
+    font-size: 14px;
+}
